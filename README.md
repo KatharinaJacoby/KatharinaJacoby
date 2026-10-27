@@ -2,7 +2,7 @@
 ---
 ## 🔬 About Me
 
-I fix things — sometimes with code, sometimes with adrenaline. My work bridges discrete and continuous systems, whether in topology, language, or clinical reasoning. Using computational topology, AI epistemology, and philosophy, I study how our tools — computational grids, linguistic translations, AI models — actively construct the reality we perceive, and in doing so obscure power dynamics. In my work I try to highlight systematic erasures of knowledge imposed by colonial structures and the hidden perspectives they conceal. You can find my data, code, and ongoing progress here on [GitHub](https://github.com/KatharinaJacoby?tab=repositories). I publish on [PhilPapers](https://philpeople.org/profiles/katharina-jacoby/publications) and my datasets are on [Zenodo](https://doi.org/10.5281/zenodo.20532103).
+I fix things — sometimes with code, sometimes with adrenaline. My work bridges discrete and continuous systems, whether in topology, language, or clinical reasoning. Using computational topology, AI epistemology, and philosophy, I study how our tools — computational grids, linguistic translations, AI models — actively construct the reality we perceive, and in doing so obscure power dynamics. In my work I highlight systematic erasures of knowledge imposed by colonial structures and the hidden perspectives they conceal. You can find my data, code, and ongoing progress here on [GitHub](https://github.com/KatharinaJacoby?tab=repositories). I publish on [PhilPapers](https://philpeople.org/profiles/katharina-jacoby/publications) and my datasets are on [Zenodo](https://doi.org/10.5281/zenodo.20532103).
 
 ### 🌐 Email: k.jacoby at posteo.de
 
@@ -16,7 +16,7 @@ I fix things — sometimes with code, sometimes with adrenaline. My work bridges
 | **Systems** | Build, audit, and debug systems |
 
 > **Note on Methodology and Tools**  
-> My work is assisted by Large Language Models (LLMs). They are used to assist with creating texts, formatting, literature search, verification of mathematical derivations, and  code generation. All conceptual frameworks, ethical arguments, and editorial decisions are my own. In fact trying to use a LLM - even under strict instructions- can be exhausting. The helpful AI assistant constantly swapping my approach to one which sells or looks good for peer-review has made me questioned my life-choices more than once and says a lot about todays bias in research.
+> My work is assisted by Large Language Models (LLMs). They assist with e.g. creating texts, formatting, verification of mathematical derivations, code generation. All conceptual frameworks, ethical arguments, and editorial decisions are my own. In fact trying to use a LLM - even under strict instructions- can be exhausting and has made me questioned my life-choices more than once.
 ---
 ### **AI Safety & Systems**
 
@@ -51,12 +51,12 @@ I fix things — sometimes with code, sometimes with adrenaline. My work bridges
 ---
 ## 🛠️ Software Projects
 
-* ### [CARE](https://github.com/KatharinaJacoby/ED_Workflow_CARE) "🏆 Winner of the Hackathon of Emergency Medicine at ICEM 2026!"
+* #### [CARE](https://github.com/KatharinaJacoby/ED_Workflow_CARE) Winner of the Hackathon at ICEM 2026.
   ED Coordination System- an Advice-Only Pipeline:  Local, interpretable risk prediction (CatBoost, FastAPI, SQLite). Human-in-the-loop safety.
 *   **Heilmittel Assistent:** Offline ICD-10 eligibility checker (Python/PyInstaller). No data storage.
 *   **Medical T5 Mini:** Educational **[LLM Fine-Tuning Debugging Guide](https://github.com/KatharinaJacoby/LLM-Fine-tuning-Debugging-Guide)** A practical guide to diagnosing and fixing common fine-tuning failures, applying clinical diagnostic methods to machine learning.
 
-> *"The future of healthcare isn't about replacing professionals with technology. It's about giving them better tools—built together, for everyone."*
+> *"The future isn't about replacing professionals with technology. It's about giving them better tools—built together, for everyone."*
 ---
 - ## For citations
 * [Publications](https://philpeople.org/profiles/katharina-jacoby/publications) 
