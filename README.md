@@ -2,16 +2,16 @@
 ---
 ## 🔬 About Me
 
-I fix things — sometimes with code, sometimes with adrenaline. My work bridges discrete and continuous systems, whether in topology, language, or clinical reasoning. Using computational topology, AI epistemology, and philosophy, I study how our tools — computational grids, linguistic translations, AI models — actively construct the reality we perceive, and in doing so obscure power dynamics. In my work I highlight systematic erasures of knowledge imposed by colonial structures and the hidden perspectives they conceal. You can find my data, code, and ongoing progress here on [GitHub](https://github.com/KatharinaJacoby?tab=repositories). I publish on [PhilPapers](https://philpeople.org/profiles/katharina-jacoby/publications) and my datasets are on [Zenodo](https://doi.org/10.5281/zenodo.20532103).
+I fix things — sometimes with code, sometimes with adrenaline. My interest bridges discrete and continuous systems, whether in topology, language, or clinical reasoning. Using computational topology, AI epistemology, and philosophy, I study how our tools — computational grids, linguistic translations, AI models — actively construct the reality we perceive, and in doing so often obscure power dynamics. In my work I highlight systematic erasures of knowledge imposed by colonial structures and the hidden perspectives they conceal. You can find my data, code, and ongoing progress here on [GitHub](https://github.com/KatharinaJacoby?tab=repositories). I publish on [PhilPapers](https://philpeople.org/profiles/katharina-jacoby/publications) and my datasets are on [Zenodo](https://doi.org/10.5281/zenodo.20532103).
 
 ### 🌐 Email: k.jacoby at posteo.de
 
-### Core Research Areas
+### Core Areas Of Interest
 | Domain | Focus |
 |--------|-------|
 | **Computational Topology** | Discrete twisted lattices, scaling behavior, finite-size effects, and the geometry of digital grids |
 | **AI Safety** | Structural vulnerabilities, contextual contamination, LLM drift and the gendered accelerant |
-| **AI Epistemology & Ethics** | The "Right to Hesitate," and how AI systems shape perceived reality and hide power dynamics |
+| **AI Epistemology & Ethics** | how AI systems shape perceived reality and hide power dynamics |
 | **Symbol Grounding & Semiotics** | Moving beyond token-based "phantom fluency" toward embodied, relational logic in continuous substrates |
 | **Systems** | Build, audit, and debug systems |
 
@@ -70,5 +70,5 @@ I fix things — sometimes with code, sometimes with adrenaline. My work bridges
 
 ---
 
-> ⚠️ AI Training Opt-Out
+> *⚠️ AI Training Opt-Out
 This repository is **excluded from all AI training datasets** under [GitHub's DMCA policy](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy).
