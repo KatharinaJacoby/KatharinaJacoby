@@ -6,10 +6,10 @@ I fix things — sometimes with code, sometimes with adrenaline. My interest bri
 
 ### 🌐 Email: k.jacoby at posteo.de
 
-### Core Areas Of Interest
+### Areas Of Interest
 | Domain | Focus |
 |--------|-------|
-| **Computational Topology** | Discrete twisted lattices, scaling behavior, finite-size effects, and the geometry of digital grids |
+| **Computational Topology** | Discrete twisted lattices, scaling behavior, finite-size effects, and the effects of digital grids |
 | **AI Safety** | Structural vulnerabilities, contextual contamination, LLM drift and the gendered accelerant |
 | **AI Epistemology & Ethics** | how AI systems shape perceived reality and hide power dynamics |
 | **Symbol Grounding & Semiotics** | Moving beyond token-based "phantom fluency" toward embodied, relational logic in continuous substrates |
@@ -40,7 +40,7 @@ I fix things — sometimes with code, sometimes with adrenaline. My interest bri
 ### **Mathematics & Computation**
 
 - **[Pattern recognition in discrete twisted lattices](https://github.com/KatharinaJacoby/discrete-twisted-lattices-patterns)**
-  - A Descriptive Study of Scaling Behavior and Finite-Size Effects and how our tools shape the outcome. Repo includes data, code and discussion.
+  - A Descriptive Process of how our tools shape the outcome. Repo includes data, code and discussion.
 
 - **[A Non-Technical Companion Guide: Understanding the Grid, the Glitch, and the Geometry](https://github.com/KatharinaJacoby/discrete-twisted-lattices-patterns](https://github.com/KatharinaJacoby/discrete-twisted-lattices-patterns/blob/main/Non-Tech%20Companion%20Guide%3A%20Understanding%20the%20Grid%2C%20the%20Glitch%2C%20and%20the%20Geometry.md))**
   - This companion guide to "Pattern Recognition in Discrete Twisted Lattices: A Descriptive Study of Scaling Behavior and Finite-Size Effects" (Jacoby, 2026) makes the formal results accessible to non-specialist readers, inviting interdisciplinary engagement with the epistemological questions they raise. 
